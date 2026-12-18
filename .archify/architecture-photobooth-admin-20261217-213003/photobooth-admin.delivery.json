@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "be76f5bb-23ed-4a4e-8f5d-b831d7793b17",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/candidate.json",
+  "output": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/photobooth-admin.html",
+  "specification": {
+    "sha256": "bf588f920b3d8c95fc24cd4a3b12378cba011ace3052797aa1d80c74215b6a36",
+    "bytes": 47302
+  },
+  "artifact": {
+    "sha256": "f51522fc3726fb2e140892fcaa845b0c93594dfaf9b35213a9fa5f250d1c718c",
+    "bytes": 981028
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/candidate.json",
+    "sha256": "bf588f920b3d8c95fc24cd4a3b12378cba011ace3052797aa1d80c74215b6a36",
+    "bytes": 47302
+  },
+  "artifact": {
+    "path": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/photobooth-admin.html",
+    "sha256": "f51522fc3726fb2e140892fcaa845b0c93594dfaf9b35213a9fa5f250d1c718c",
+    "bytes": 981028
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [
+    {
+      "code": "i18n/translation-coverage",
+      "severity": "warning",
+      "message": "meta.locale \"fr\" resolves 513/542 renderer-owned messages (94%) from 513 meta.translations entries; 29 fall back to English.",
+      "subject": {
+        "diagramType": "architecture",
+        "path": "/meta/translations"
+      },
+      "evidence": {
+        "locale": "fr",
+        "resolvedLocale": "fr",
+        "bundledLocale": null,
+        "translatedKeys": 513,
+        "totalKeys": 542,
+        "appliedOverrideKeys": 513,
+        "missingKeys": [
+          "viewer.diagnosis.button",
+          "viewer.diagnosis.title",
+          "viewer.diagnosis.local",
+          "viewer.diagnosis.starMapTitle",
+          "viewer.diagnosis.starMap",
+          "viewer.diagnosis.modelTitle",
+          "viewer.diagnosis.model",
+          "viewer.diagnosis.countsTitle",
+          "viewer.diagnosis.counts",
+          "viewer.diagnosis.findingsTitle"
+        ],
+        "missingKeysTotal": 29,
+        "englishSource": {
+          "viewer.diagnosis.button": "Code Analysis",
+          "viewer.diagnosis.title": "Architecture Diagnosis",
+          "viewer.diagnosis.local": "Built into Archify, runs locally",
+          "viewer.diagnosis.starMapTitle": "Radial star map",
+          "viewer.diagnosis.starMap": "Explore dependencies across files and functions in a radial star map.",
+          "viewer.diagnosis.modelTitle": "Rotatable 3D model",
+          "viewer.diagnosis.model": "Rotate a 3D model to see how modules connect.",
+          "viewer.diagnosis.countsTitle": "Issues per component",
+          "viewer.diagnosis.counts": "See issue counts on each component in this diagram, including the most crowded areas, dependency cycles, and dependencies the diagram doesn’t show.",
+          "viewer.diagnosis.findingsTitle": "Source and AI fixes"
+        }
+      },
+      "supportedFixes": [
+        "Add each missing key to meta.translations, translating its English source string and keeping its {placeholders}."
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/review-2/photobooth-admin.finalize.json",
+    "summaryReceipt": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/review-2/photobooth-admin.finalize-summary.json",
+    "browserCheckReceipt": "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/review-2/photobooth-admin.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "381e27403430f4d6503446f8a92c4c7fe2aff877",
+    "count": 33
+  },
+  "codeAnalysisOffer": {
+    "action": "offer-code-analysis",
+    "reason": "Archify’s built-in Architecture Diagnosis adds component findings, a radial star map, and a rotatable 3D view of repository dependencies.",
+    "instruction": "Use the referenced pitch once per repository and wait for consent before starting.",
+    "dependencies": "installed",
+    "diagramButton": true,
+    "quality": "showcase",
+    "start": {
+      "argv": [
+        "/home/nico/.local/share/mise/installs/node/26.14.0/bin/node",
+        "/home/nico/.agents/skills/archify/bin/archify.mjs",
+        "start",
+        "/home/nico/PycharmProjects/photobooth_admin",
+        "--ir",
+        "/home/nico/PycharmProjects/photobooth_admin/.archify/architecture-photobooth-admin-20261217-213003/candidate.json",
+        "--quality",
+        "showcase"
+      ]
+    },
+    "reference": "references/delivery-contract.md#architecture-diagnosis-offer"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.5",
+    "availableVersion": "3.3.5",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-17T20:30:19.928Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 11598,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "resolvedCrossovers": 5
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [
+        {
+          "left": {
+            "id": "tui-config",
+            "from": "tui",
+            "to": "config",
+            "label": "lit / écrit config.toml",
+            "collectionIndex": 1,
+            "artifactIndex": 2
+          },
+          "right": {
+            "id": "actions-pc",
+            "from": "actions",
+            "to": "pc_launcher",
+            "label": "POST /archive (SHA-256)",
+            "collectionIndex": 7,
+            "artifactIndex": 8
+          },
+          "point": [
+            437,
+            246
+          ]
+        },
+        {
+          "left": {
+            "id": "tui-system",
+            "from": "tui",
+            "to": "system",
+            "label": "interroge l&#39;état",
+            "collectionIndex": 2,
+            "artifactIndex": 3
+          },
+          "right": {
+            "id": "actions-pc",
+            "from": "actions",
+            "to": "pc_launcher",
+            "label": "POST /archive (SHA-256)",
+            "collectionIndex": 7,
+            "artifactIndex": 8
+          },
+          "point": [
+            447,
+            313
+          ]
+        },
+        {
+          "left": {
+            "id": "actions-helper",
+            "from": "actions",
+            "to": "helper",
+            "label": "sudo -n &lt;action&gt;",
+            "collectionIndex": 4,
+            "artifactIndex": 5
+          },
+          "right": {
+            "id": "system-gallery",
+            "from": "system",
+            "to": "gallery",
+            "label": "ssh : état galerie",
+            "collectionIndex": 10,
+            "artifactIndex": 11
+          },
+          "point": [
+            706,
+            486
+          ]
+        },
+        {
+          "left": {
+            "id": "actions-storage",
+            "from": "actions",
+            "to": "pi_storage",
+            "label": "archive · copie · supprime",
+            "collectionIndex": 5,
+            "artifactIndex": 6
+          },
+          "right": {
+            "id": "system-gallery",
+            "from": "system",
+            "to": "gallery",
+            "label": "ssh : état galerie",
+            "collectionIndex": 10,
+            "artifactIndex": 11
+          },
+          "point": [
+            671.5,
+            486
+          ]
+        },
+        {
+          "left": {
+            "id": "system-gallery",
+            "from": "system",
+            "to": "gallery",
+            "label": "ssh : état galerie",
+            "collectionIndex": 10,
+            "artifactIndex": 11
+          },
+          "right": {
+            "id": "actions-pkgs",
+            "from": "actions",
+            "to": "pkg_sources",
+            "label": "pip install · git pull",
+            "collectionIndex": 15,
+            "artifactIndex": 16
+          },
+          "point": [
+            996,
+            486
+          ]
+        }
+      ],
+      "detours": [],
+      "truncated": false
+    },
+    "hints": [
+      "tui → config crosses actions → pc_launcher: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "tui → system crosses actions → pc_launcher: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "actions → helper crosses system → gallery: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "actions → pi_storage crosses system → gallery: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "system → gallery crosses actions → pkg_sources: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor."
+    ],
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}
